@@ -1,0 +1,45 @@
+{% extends 'admin/master.html' %}
+
+{% block body %}
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-12">
+            <h1>Панель Администратора</h1>
+            <p class="lead">Добро пожаловать в управление Кадастровым Ботом.</p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="panel panel-primary">
+                        <div class="panel-heading">Лиды</div>
+                        <div class="panel-body">
+                            Управляйте заявками клиентов.
+                            <br><br>
+                            <a href="{{ url_for('lead.index_view') }}" class="btn btn-default">Перейти</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="panel panel-success">
+                        <div class="panel-heading">Услуги</div>
+                        <div class="panel-body">
+                            Редактируйте список услуг и цен.
+                            <br><br>
+                            <a href="{{ url_for('service.index_view') }}" class="btn btn-default">Перейти</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="panel panel-info">
+                        <div class="panel-heading">Сообщения</div>
+                        <div class="panel-body">
+                            Просмотр истории переписки.
+                            <br><br>
+                            <a href="{{ url_for('chatmessage.index_view') }}" class="btn btn-default">Перейти</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

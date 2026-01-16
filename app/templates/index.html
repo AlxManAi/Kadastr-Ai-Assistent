@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кадастровый Чат-бот</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}?v=2">
+</head>
+
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="avatar-container">
+                <img src="{{ url_for('static', filename='img/lyudmila_avatar.png') }}?v=2" alt="Avatar" class="avatar">
+                <div class="status-indicator"></div>
+            </div>
+            <div class="header-info">
+                <h3>Людмила</h3>
+                <span class="status-text">Онлайн • Кадастровый инженер</span>
+            </div>
+        </div>
+        <div id="chat-box" class="chat-box">
+            <!-- Messages appear here -->
+            <div id="typing-indicator" class="message bot-message typing hidden">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Напишите вопрос..." />
+            <button onclick="sendMessage()">➤</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>
